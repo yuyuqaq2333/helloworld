@@ -1,2 +1,7 @@
-# helloworld
-暂无
+#include<stdio.h>
+
+int main()
+{
+ printf("Hllo World!\n");
+ return 0;
+{
